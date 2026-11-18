@@ -11,6 +11,7 @@ Toda la documentación está organizada en secciones, siguiendo un orden formal 
 | 3. Requerimientos de Interfaces | UI, hardware, software y comunicaciones |
 | 4. Características del Sistema | Historias de Usuario divididas en módulos del sistema |
 | 5. Requisitos No Funcionales | Restricciones de tecnología y requisitos significativos de arquitectura |
+| 6. Mockups | Mockup de cada historia de usuario (draw.io) |
 
 ## Descripción general del proyecto
 Dronflow tiene como finalidad centralizar la operación de una flota de drones. El sistema busca:
@@ -53,6 +54,7 @@ En esta wiki se presenta:
 * Introducción, descripción general y restricciones del proyecto.
 * Historias de usuario (HU-01 a HU-22), cada una con su issue en el repositorio.
 * Requisitos no funcionales y restricciones de tecnología.
+* Mockups de cada historia de usuario (HU-01 a HU-22).
 
 ## Autor
 Juan Esteban Cuaran Santander
